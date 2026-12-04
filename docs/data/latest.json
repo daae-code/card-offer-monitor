@@ -24,20 +24,9 @@
       "platform": "현대카드 공식",
       "url": "https://www.hyundaicard.com/cpb/ev/CPBEV0101_01.hc",
       "highlights": [
-        "현대카드 회원가입 로그인 이벤트 진행 중 종료 전체 캐시백 무이자 할인 M포인트 기타 검색어 삭제하기 검색하기 넥슨 현대카드 Edition2 발급 시 연회비 상당 포인트 적립 2026.",
-        " 31 종료 쏘카카드 최대 6만원 즉시 할인 + 최대 10% 크레딧 적립 2026.",
-        " 31 종료 대한항공카드 이벤트 최대 1만 마일 적립 + 항공권&기프티콘 추첨 2026.",
-        " 31 종료 신규 회원 첫 발급 혜택 연회비 100% 캐시백!",
-        " 31 종료 메리츠화재 다이렉트 자동차보험 30만원 이상 결제 시 3만 주유권 제공 2026.",
-        " 31 종료 Maurizio Cattelan 스페셜 플레이트 및 패키지 발급 수수료 캐시백 2026.",
-        " 31 종료 the Green Edition4 신규 회원 연회비 캐시백 이벤트 2026.",
-        " 31 종료 the Pink Edition3 신규 회원 연회비 캐시백 이벤트 2026.",
-        " 31 종료 삼성화재 다이렉트 자동차보험 신규 가입 시 최대 3만원 주유권 제공 2026.",
-        " 31 종료 롯데손해보험 다이렉트 자동차보험 신규 가입 시 주유권 최대 3만원 제공 2026.",
-        " 31 종료 케이뱅크 BUSINESS 현대카드 최대 30% 적립+최대 48만원 캐시백 2026.",
-        " 31 종료 현대카드 알파벳카드 신규 회원 연회비 캐시백 이벤트 2026."
+        "수집 실패: HTTPSConnectionPool(host='www.hyundaicard.com', port=443): Max retries exceeded with url: /cpb/ev/CPBEV0101_01.hc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hyundaicard.com', port=443) at 0x79cf29743190>, 'Connection to www.hyundaicard.com timed out. (connect timeout=20)'))"
       ],
-      "status": "확인됨"
+      "status": "실패"
     }
   ]
 }
