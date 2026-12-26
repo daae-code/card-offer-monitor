@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "offers": [
     {
       "company": "KB국민카드",
@@ -44,7 +44,7 @@
       "platform": "현대카드 공식",
       "url": "https://www.hyundaicard.com/cpb/ev/CPBEV0101_01.hc",
       "highlights": [
-        "수집 실패: HTTPSConnectionPool(host='www.hyundaicard.com', port=443): Max retries exceeded with url: /cpb/ev/CPBEV0101_01.hc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hyundaicard.com', port=443) at 0x7f265e678e90>, 'Connection to www.hyundaicard.com timed out. (connect timeout=20)'))"
+        "수집 실패: HTTPSConnectionPool(host='www.hyundaicard.com', port=443): Max retries exceeded with url: /cpb/ev/CPBEV0101_01.hc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hyundaicard.com', port=443) at 0x7f03f6e59150>, 'Connection to www.hyundaicard.com timed out. (connect timeout=20)'))"
       ],
       "status": "실패"
     }
